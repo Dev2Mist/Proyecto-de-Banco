@@ -1,0 +1,534 @@
+# depslib dependency file v1.0
+1698539157 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\main.c
+	<stdio.h>
+	<stdlib.h>
+	"TDA_CLIENTE.h"
+	"TDA_SUCURSAL.h"
+	"MENU.h"
+	"TDA_DOMICILIO.h"
+
+1698538271 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_cliente.c
+	<stdio.h>
+	<stdlib.h>
+	"TDA_CLIENTE.h"
+	<stdbool.h>
+
+1698523162 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_cliente.h
+	"LISTA.h"
+
+1698532031 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\util.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+
+1696342036 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\util.h
+	<stddef.h>
+
+1698519869 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_domicilio.c
+	<stdio.h>
+	<stdlib.h>
+	"TDA_DOMICILIO.h"
+	"TDA_SUCURSAL.h"
+
+1697558253 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_domicilio.h
+	"Util.h"
+	"LISTA.h"
+
+1698528699 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_sucursal.h
+	"TDA_CAJA.h"
+	"TDA_DOMICILIO.h"
+	"Util.h"
+
+1698539148 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_sucursal.c
+	<stdio.h>
+	<stdlib.h>
+	"TDA_SUCURSAL.h"
+
+1698454946 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_menu.c
+	<stdio.h>
+	<stdlib.h>
+	"TDA_MENU.h"
+
+1697498778 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_menu.h
+	"stdbool.h"
+	"TDA_SUCURSAL.h"
+	"TDA_DOMICILIO.h"
+	"TDA_CAJA.h"
+	"LISTA.h"
+	"TDA_CLIENTE.h"
+	"TDA_BANCO.h"
+
+1698434055 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_banco.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_BANCO.h"
+
+1698434047 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_banco.h
+	"TDA_CLIENTE.h"
+	"TDA_CUENTA.h"
+	"TDA_DOMICILIO.h"
+
+1695603024 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_cuenta.h
+
+1697508001 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_cuenta.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_CUENTA.h"
+
+1696905387 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_cajero.c
+	"Util.h"
+	"TDA_CAJERO.h"
+
+1695603164 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_cajero.h
+
+1695603658 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_fecha.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_FECHA.h"
+
+1695603489 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_fecha.h
+
+1695603652 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_cheque.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_CHEQUE.h"
+
+1695603669 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_cheque.h
+
+1695603849 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_impuestos.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_FECHA.h"
+	"TDA_IMPUESTOS.h"
+
+1698461321 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_impuestos.h
+	"TDA_FECHA.h"
+
+1695603752 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_movimientos.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_MOVIMIENTOS.h"
+
+1695603852 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_movimientos.h
+	"TDA_CHEQUE.h"
+	"TDA_CUENTA.h"
+	"TDA_FECHA.h"
+	"TDA_IMPUESTOS.h"
+
+1696345825 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\caja.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"Caja.h"
+
+1696345789 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\caja.h
+	<stdbool.h>
+
+1696422571 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_cola.c
+
+1696422617 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_cola.h
+
+1696432780 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\cola.c
+	<stdbool.h>
+	"Cola.h"
+	"Util.h"
+
+1697167061 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_caja.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_CAJA.h"
+
+1698523175 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\tda_caja.h
+	<stdbool.h>
+
+1697506191 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"Nodo.h"
+	"Util.h"
+
+1697506810 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\nodo.h
+	<stdio.h>
+	<stdlib.h>
+
+1696432916 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\cola.h
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	"Nodo.h"
+
+1697557122 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\lista.c
+	<stdbool.h>
+	"LISTA.h"
+
+1697219463 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\lista.h
+	<stdbool.h>
+	"Util.h"
+	"Nodo.h"
+
+1697641073 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\main_prueba.c
+	<stdio.h>
+	<stdlib.h>
+
+1698543417 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\menu.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	"TDA_BANCO.h"
+	"TDA_CAJA.h"
+	"TDA_CAJERO.h"
+	"TDA_CLIENTE.h"
+	"TDA_DOMICILIO.h"
+	"TDA_IMPUESTOS.h"
+	"TDA_MOVIMIENTOS.h"
+	"TDA_SUCURSAL.h"
+	"TDA_FECHA.h"
+	"Util.h"
+	"TDA_CUENTA.h"
+	"TDA_CHEQUE.h"
+	"MENU.h"
+	"LISTA.h"
+	"COLA.h"
+	"MenuClientes.h"
+	"MenuABM.h"
+
+1698461517 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\menu.h
+	"stdbool.h"
+	"TDA_SUCURSAL.h"
+	"TDA_DOMICILIO.h"
+	"TDA_CAJA.h"
+	"LISTA.h"
+	"TDA_CLIENTE.h"
+	"TDA_BANCO.h"
+
+1698536218 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\menuclientes.c
+	"stdio.h"
+	"stdlib.h"
+	"MenuClientes.h"
+
+1698531226 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\menuclientes.h
+	"Lista.h"
+	"TDA_MOVIMIENTOS.h"
+	"TDA_IMPUESTOS.h"
+	"Util.h"
+	"TDA_CLIENTE.h"
+	"TDA_CAJERO.h"
+	"TDA_CAJA.h"
+	"COLA.h"
+	"TDA_SUCURSAL.h"
+
+1698543771 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\menuabm.c
+	"stdio.h"
+	"stdlib.h"
+	"MenuABM.h"
+	"Util.h"
+
+1698543208 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\practica\proyecto_banco\proyecto banco\menuabm.h
+	"Lista.h"
+	"TDA_MOVIMIENTOS.h"
+	"TDA_IMPUESTOS.h"
+	"Util.h"
+	"TDA_CLIENTE.h"
+	"TDA_CAJERO.h"
+	"TDA_CAJA.h"
+	"COLA.h"
+	"TDA_SUCURSAL.h"
+
+1698775882 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\cola.c
+	<stdbool.h>
+	"Cola.h"
+	"Util.h"
+	"TDA_CLIENTE.h"
+
+1696432918 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\cola.h
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	"Nodo.h"
+
+1697506812 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\nodo.h
+	<stdio.h>
+	<stdlib.h>
+
+1696342038 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\util.h
+	<stddef.h>
+
+1697557124 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\lista.c
+	<stdbool.h>
+	"LISTA.h"
+
+1697219464 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\lista.h
+	<stdbool.h>
+	"Util.h"
+	"Nodo.h"
+
+1699059339 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\main.c
+	<stdio.h>
+	<stdlib.h>
+	"TDA_CLIENTE.h"
+	"TDA_SUCURSAL.h"
+	"MENU.h"
+	"TDA_DOMICILIO.h"
+	"TDA_CAJERO.h"
+	"TDA_CUENTA.h"
+	"TDA_FECHA.h"
+	"TDA_Dia_Y_Hora.h"
+	"COLA.h"
+	"TDA_IMPUESTOS.h"
+
+1698885510 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_cliente.h
+	"LISTA.h"
+	"TDA_CUENTA.h"
+	"TDA_IMPUESTOS.h"
+	"TDA_DOMICILIO.h"
+
+1698639552 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_sucursal.h
+	"TDA_CAJA.h"
+	"TDA_DOMICILIO.h"
+	"Util.h"
+
+1698674749 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_caja.h
+	<stdbool.h>
+	"TDA_CAJERO.h"
+	"TDA_IMPUESTOS.h"
+
+1698696501 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_domicilio.h
+	"Util.h"
+	"LISTA.h"
+
+1698641421 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\menu.h
+	"stdbool.h"
+	"TDA_SUCURSAL.h"
+	"TDA_DOMICILIO.h"
+	"TDA_CAJA.h"
+	"LISTA.h"
+	"TDA_CLIENTE.h"
+	"TDA_BANCO.h"
+
+1698434048 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_banco.h
+	"TDA_CLIENTE.h"
+	"TDA_CUENTA.h"
+	"TDA_DOMICILIO.h"
+
+1698684943 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_cuenta.h
+
+1699228579 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\menu.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	"TDA_BANCO.h"
+	"TDA_CAJA.h"
+	"TDA_CAJERO.h"
+	"TDA_CLIENTE.h"
+	"TDA_DOMICILIO.h"
+	"TDA_IMPUESTOS.h"
+	"TDA_MOVIMIENTOS.h"
+	"TDA_SUCURSAL.h"
+	"TDA_FECHA.h"
+	"Util.h"
+	"TDA_CUENTA.h"
+	"TDA_CHEQUE.h"
+	"MENU.h"
+	"LISTA.h"
+	"COLA.h"
+	"MenuClientes.h"
+	"MenuABM.h"
+	"Menu_Cajero.h"
+
+1698694857 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_cajero.h
+	"Util.h"
+	"TDA_CAJERO.h"
+
+1698884028 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_impuestos.h
+	"TDA_FECHA.h"
+	<stdbool.h>
+	"string.h"
+
+1698674342 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_fecha.h
+
+1695603854 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_movimientos.h
+	"TDA_CHEQUE.h"
+	"TDA_CUENTA.h"
+	"TDA_FECHA.h"
+	"TDA_IMPUESTOS.h"
+
+1698687328 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_cheque.h
+	"TDA_Dia_Y_Hora.h"
+	"TDA_FECHA.h"
+
+1698867580 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\menuclientes.h
+	"Lista.h"
+	"TDA_MOVIMIENTOS.h"
+	"TDA_IMPUESTOS.h"
+	"Util.h"
+	"TDA_CLIENTE.h"
+	"TDA_CAJERO.h"
+	"TDA_CAJA.h"
+	"COLA.h"
+	"TDA_SUCURSAL.h"
+
+1698543210 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\menuabm.h
+	"Lista.h"
+	"TDA_MOVIMIENTOS.h"
+	"TDA_IMPUESTOS.h"
+	"Util.h"
+	"TDA_CLIENTE.h"
+	"TDA_CAJERO.h"
+	"TDA_CAJA.h"
+	"COLA.h"
+	"TDA_SUCURSAL.h"
+
+1699228945 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\menuclientes.c
+	"stdio.h"
+	"stdlib.h"
+	"MenuClientes.h"
+	"COLA.h"
+
+1697506192 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\nodo.c
+	<stdio.h>
+	<stdlib.h>
+	"Nodo.h"
+	"Util.h"
+
+1698434056 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_banco.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_BANCO.h"
+
+1698638103 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_caja.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	"Util.h"
+	"TDA_CAJA.h"
+	<string.h>
+
+1698696923 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_cajero.c
+	<stdlib.h>
+	<string.h>
+	"stdio.h"
+	"TDA_CAJERO.h"
+
+1698687395 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_cheque.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_CHEQUE.h"
+
+1699040385 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_cliente.c
+	<stdio.h>
+	<stdlib.h>
+	"TDA_CLIENTE.h"
+	<stdbool.h>
+	"TDA_FECHA.h"
+	"TDA_Dia_Y_Hora.h"
+	<string.h>
+	"COLA.h"
+	"TDA_IMPUESTOS.h"
+
+1699039937 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_cuenta.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_CUENTA.h"
+
+1698886368 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_domicilio.c
+	<stdio.h>
+	<stdlib.h>
+	"TDA_DOMICILIO.h"
+	"TDA_SUCURSAL.h"
+
+1698594775 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_fecha.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_FECHA.h"
+
+1699059267 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_impuestos.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_IMPUESTOS.h"
+	"TDA_Dia_Y_Hora.h"
+	"LISTA.h"
+	"TDA_CLIENTE.h"
+
+1695603754 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_movimientos.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+	"TDA_MOVIMIENTOS.h"
+
+1698697193 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_sucursal.c
+	<stdio.h>
+	<stdlib.h>
+	"TDA_SUCURSAL.h"
+	"TDA_CAJERO.h"
+	<string.h>
+	"TDA_CLIENTE.h"
+
+1698794358 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\util.c
+	<stdio.h>
+	<stdlib.h>
+	"Util.h"
+
+1699228630 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\menu_abm.c
+	"stdio.h"
+	"stdlib.h"
+	"Menu_ABM.h"
+
+1698595295 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_dia_y_hora.h
+
+1698596783 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_dia_y_hora.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<stdbool.h>
+	"TDA_FECHA.h"
+	"TDA_Dia_Y_Hora.h"
+	"Util.h"
+
+1698604411 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\menu_abm.h
+	"Lista.h"
+	"TDA_MOVIMIENTOS.h"
+	"TDA_IMPUESTOS.h"
+	"Util.h"
+	"TDA_CLIENTE.h"
+	"TDA_CAJERO.h"
+	"TDA_CAJA.h"
+	"COLA.h"
+	"TDA_SUCURSAL.h"
+	"TDA_DOMICILIO.h"
+
+1699229063 source:c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\menu_cajero.c
+	<stdio.h>
+	<stdlib.h>
+	"Menu_Cajero.h"
+	"MENU.h"
+	"TDA_CLIENTE.h"
+	"COLA.h"
+	<stdbool.h>
+
+1697498780 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\tda_menu.h
+	"stdbool.h"
+	"TDA_SUCURSAL.h"
+	"TDA_DOMICILIO.h"
+	"TDA_CAJA.h"
+	"LISTA.h"
+	"TDA_CLIENTE.h"
+	"TDA_BANCO.h"
+
+1698973217 c:\users\tu hermana\desktop\benjamín\unla\licenciatura en sistemas\año 1\programación de computadoras\proyecto banco\menu_cajero.h
+	"LISTA.h"
+	"COLA.h"
+	"TDA_SUCURSAL.h"
+	"TDA_CLIENTE.h"
+

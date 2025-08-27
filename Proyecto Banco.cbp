@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Proyecto Banco" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Proyecto Banco" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Proyecto Banco" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="COLA.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="COLA.h" />
+		<Unit filename="LISTA.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="LISTA.h" />
+		<Unit filename="MENU.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="MENU.h" />
+		<Unit filename="MenuClientes.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="MenuClientes.h" />
+		<Unit filename="Menu_ABM.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Menu_ABM.h" />
+		<Unit filename="Menu_Cajero.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Menu_Cajero.h" />
+		<Unit filename="NODO.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="NODO.h" />
+		<Unit filename="TDA_BANCO.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_BANCO.h" />
+		<Unit filename="TDA_CAJA.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_CAJA.h" />
+		<Unit filename="TDA_CAJERO.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_CAJERO.h" />
+		<Unit filename="TDA_CHEQUE.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_CHEQUE.h" />
+		<Unit filename="TDA_CLIENTE.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_CLIENTE.h" />
+		<Unit filename="TDA_CUENTA.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_CUENTA.h" />
+		<Unit filename="TDA_DOMICILIO.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_DOMICILIO.h" />
+		<Unit filename="TDA_Dia_Y_Hora.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_Dia_Y_Hora.h" />
+		<Unit filename="TDA_FECHA.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_FECHA.h" />
+		<Unit filename="TDA_IMPUESTOS.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_IMPUESTOS.h" />
+		<Unit filename="TDA_MENU.c">
+			<Option compilerVar="CC" />
+			<Option compile="0" />
+			<Option link="0" />
+		</Unit>
+		<Unit filename="TDA_MENU.h" />
+		<Unit filename="TDA_MOVIMIENTOS.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_MOVIMIENTOS.h" />
+		<Unit filename="TDA_SUCURSAL.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="TDA_SUCURSAL.h" />
+		<Unit filename="Util.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="Util.h" />
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
